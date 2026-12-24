@@ -1,0 +1,12 @@
+﻿node_modules/
+data/
+.env
+*.sqlite*
+*.log
+*.zip
+.env.*
+!.env.example
+*.dump
+admin-key.txt
+postgres.json*
+stop-old-stockwise.ps1

@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stockwise • Inventory</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside>
+      <strong
+        ><svg viewBox="0 0 32 32" fill="currentColor">
+          <path
+            d="M1 9L16 1L31 9L16 17ZM1 16L5 14L16 20L27 14L31 16L16 24ZM1 23L5 21L16 27L27 21L31 23L16 31Z"
+          /></svg
+        >Stockwise</strong
+      ><small>Workspace</small>
+      <nav id="nav"></nav>
+      <div style="margin-top: auto"></div>
+      <nav id="bottom"></nav>
+    </aside>
+    <main>
+      <header>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search products or barcodes…"
+          aria-label="Search inventory"
+        />
+        <div class="actions" id="tools"></div>
+      </header>
+      <div id="content"></div>
+    </main>
+    <dialog id="box" aria-labelledby="title"><form id="form"></form></dialog>
+    <div id="paper"></div>
+    <script defer src="api.js"></script>
+    <script defer src="accounts.js"></script>
+    <script defer src="charts.js"></script>
+    <script defer src="forms.js"></script>
+    <script defer src="reports.js"></script>
+    <script defer src="pricing.js"></script>
+    <script defer src="billing.js"></script>
+    <script defer src="management.js"></script>
+    <script defer src="app.js"></script>
+  </body>
+</html>

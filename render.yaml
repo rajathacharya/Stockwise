@@ -1,0 +1,21 @@
+﻿services:
+  - type: web
+    name: stockwise
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --include=dev && npm test
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: STORE_PASSWORD
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: stockwise-data
+      mountPath: /var/data
+      sizeGB: 1
